@@ -1,0 +1,44 @@
+[
+  {
+    "label": "Lazygit",
+    "command": "lazygit",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal": "always",
+    "hide": "on_success",
+    "target": "center"
+  },
+  {
+    "label": "Yazi",
+    "command": "yazi",
+    "args": ["$ZED_FILE"],
+    "hide": "always",
+    "allow_concurrent_runs": true,
+    "use_new_terminal": true
+  },
+  {
+    "label": "Obsidian",
+    "command": "obsidian",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "hide": "always"
+  },
+  {
+    "label": "Warp",
+    "command": "cmd.exe",
+    "args": ["/C", "start", "warp"],
+    "use_new_terminal": true,
+    "allow_concurrent_runs": true,
+    "hide": "always"
+  },
+  {
+    "label": "Ubuntu",
+    "command": "explorer.exe",
+    "args": [
+      "\"C:\\Users\\2017a\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Ubuntu.lnk\""
+    ],
+    "use_new_terminal": true,
+    "allow_concurrent_runs": true,
+    "hide": "always"
+  }
+]
